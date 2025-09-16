@@ -1,0 +1,133 @@
+{
+  "name": "example-subgraph/1.0.0",
+  "version": "1",
+  "abis": {
+    "miniamm": [
+      {
+        "type": "function",
+        "name": "addLiquidity",
+        "inputs": [
+          {
+            "name": "xAmountIn",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "yAmountIn",
+            "type": "uint256",
+            "internalType": "uint256"
+          }
+        ],
+        "outputs": [
+          {
+            "name": "lpMinted",
+            "type": "uint256",
+            "internalType": "uint256"
+          }
+        ],
+        "stateMutability": "nonpayable"
+      },
+      {
+        "type": "function",
+        "name": "removeLiquidity",
+        "inputs": [
+          {
+            "name": "lpAmount",
+            "type": "uint256",
+            "internalType": "uint256"
+          }
+        ],
+        "outputs": [
+          {
+            "name": "xAmount",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "yAmount",
+            "type": "uint256",
+            "internalType": "uint256"
+          }
+        ],
+        "stateMutability": "nonpayable"
+      },
+      {
+        "type": "function",
+        "name": "swap",
+        "inputs": [
+          {
+            "name": "xAmountIn",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "yAmountIn",
+            "type": "uint256",
+            "internalType": "uint256"
+          }
+        ],
+        "outputs": [],
+        "stateMutability": "nonpayable"
+      },
+      {
+        "type": "event",
+        "name": "AddLiquidity",
+        "inputs": [
+          {
+            "name": "xAmountIn",
+            "type": "uint256",
+            "indexed": false,
+            "internalType": "uint256"
+          },
+          {
+            "name": "yAmountIn",
+            "type": "uint256",
+            "indexed": false,
+            "internalType": "uint256"
+          }
+        ],
+        "anonymous": false
+      },
+      {
+        "type": "event",
+        "name": "Swap",
+        "inputs": [
+          {
+            "name": "xAmountIn",
+            "type": "uint256",
+            "indexed": false,
+            "internalType": "uint256"
+          },
+          {
+            "name": "yAmountIn",
+            "type": "uint256",
+            "indexed": false,
+            "internalType": "uint256"
+          },
+          {
+            "name": "xAmountOut",
+            "type": "uint256",
+            "indexed": false,
+            "internalType": "uint256"
+          },
+          {
+            "name": "yAmountOut",
+            "type": "uint256",
+            "indexed": false,
+            "internalType": "uint256"
+          }
+        ],
+        "anonymous": false
+      }
+    ]
+  },
+  "instances": [
+    {
+      "abi": "miniamm",
+      "address": "0xA89b682b4773077AF55281fb4978E3BEa8c32B33",
+      "startBlock": 21825269,
+      "chain": "flare-coston2"
+    }
+  ],
+  "enableCallHandlers": true
+}
